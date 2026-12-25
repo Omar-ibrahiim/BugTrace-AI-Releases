@@ -1,16 +1,18 @@
-# BugTrace AI for Chrome
+<img src="bugtrace.png" width="80" alt="">
+
+# BugTrace for Chrome
 
 Capture the steps, API traffic and console errors behind a QA failure, even when the test data can only be used once.
 
-**[Download the Chrome extension v0.1.0](https://github.com/Omar-ibrahiim/BugTrace-AI-Releases/releases/download/v0.1.0/BugTrace-AI-extension-v0.1.0.zip)** · [All releases](https://github.com/Omar-ibrahiim/BugTrace-AI-Releases/releases)
+**[Download the Chrome extension v0.1.1](https://github.com/Omar-ibrahiim/BugTrace-AI-Releases/releases/download/v0.1.1/BugTrace-extension-v0.1.1.zip)** · [All releases](https://github.com/Omar-ibrahiim/BugTrace-AI-Releases/releases)
 
 ## Install
 
-1. Download **BugTrace-AI-extension-v0.1.0.zip** from the release assets. The automatic source archives contain only this guide.
+1. Download **BugTrace-extension-v0.1.1.zip** from the release assets. The automatic source archives contain this guide and the logo.
 2. Extract the ZIP into a folder you can keep. No build tools are required.
 3. In Chrome 118 or later, open `chrome://extensions` and enable **Developer mode**.
 4. Click **Load unpacked** and select the folder containing `manifest.json`.
-5. Pin **BugTrace AI** from the Extensions menu.
+5. Pin **BugTrace** from the Extensions menu.
 
 ## Record a test
 
@@ -27,6 +29,6 @@ Use synthetic accounts only. Screenshots and optional silent tab videos can incl
 
 ## Verify the download
 
-SHA-256 for BugTrace-AI-extension-v0.1.0.zip
+SHA-256 for BugTrace-extension-v0.1.1.zip
 
-`707c95a92a85490cfa4844735828163f80a34bdbf514ace8f468209377e85d84`
+`13d7c8b2e6ec84ba62d866ce962300f80021786073634f22609904f1c1e04ea7`
